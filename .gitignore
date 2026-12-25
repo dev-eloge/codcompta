@@ -25,3 +25,5 @@ npm-debug.log
 yarn-error.log
 /backups
 .claude/skills/
+.github/skills/
+.claude/
